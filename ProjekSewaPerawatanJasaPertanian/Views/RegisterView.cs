@@ -62,6 +62,20 @@ namespace ProjekSewaPerawatanJasaPertanian.Views
                 MessageBox.Show($"Gagal melakukan pendaftaran: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void linkRegister_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            LoginView login = new LoginView();
+            login.Show();
+            this.Hide();
+        }
+
+        private void btnKeLogin_Click(object sender, EventArgs e)
+        {
+            LoginView login = new LoginView();
+            login.Show();
+            this.Hide();
+        }
     }
 }
     

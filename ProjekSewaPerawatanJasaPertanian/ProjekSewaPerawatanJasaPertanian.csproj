@@ -242,11 +242,41 @@
     <Compile Include="Helpers\ImageHelper.cs" />
     <Compile Include="Helpers\PasswordHelper.cs" />
     <Compile Include="Interfaces\IJasa.cs" />
+    <Compile Include="Views\Admin_View\AdminEditJasa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminEditJasa.Designer.cs">
+      <DependentUpon>AdminEditJasa.cs</DependentUpon>
+    </Compile>
     <Compile Include="Views\Admin_View\AdminDashboardView.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Views\Admin_View\AdminDashboardView.Designer.cs">
       <DependentUpon>AdminDashboardView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminHapusJasa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminHapusJasa.Designer.cs">
+      <DependentUpon>AdminHapusJasa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminPengelolaanJasa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminPengelolaanJasa.Designer.cs">
+      <DependentUpon>AdminPengelolaanJasa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminTambahJasa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminTambahJasa.Designer.cs">
+      <DependentUpon>AdminTambahJasa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminTransaksi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Admin_View\AdminTransaksi.Designer.cs">
+      <DependentUpon>AdminTransaksi.cs</DependentUpon>
     </Compile>
     <Compile Include="Views\LoginView.cs">
       <SubType>Form</SubType>
@@ -278,6 +308,24 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Views\Admin_View\AdminEditJasa.resx">
+      <DependentUpon>AdminEditJasa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Admin_View\AdminDashboardView.resx">
+      <DependentUpon>AdminDashboardView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Admin_View\AdminHapusJasa.resx">
+      <DependentUpon>AdminHapusJasa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Admin_View\AdminPengelolaanJasa.resx">
+      <DependentUpon>AdminPengelolaanJasa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Admin_View\AdminTambahJasa.resx">
+      <DependentUpon>AdminTambahJasa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Admin_View\AdminTransaksi.resx">
+      <DependentUpon>AdminTransaksi.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Views\LoginView.resx">
       <DependentUpon>LoginView.cs</DependentUpon>
     </EmbeddedResource>

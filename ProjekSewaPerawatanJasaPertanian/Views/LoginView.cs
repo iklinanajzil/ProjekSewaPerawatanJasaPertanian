@@ -12,6 +12,8 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using ProjekSewaPerawatanJasaPertanian.Views.Admin_View;
 using ProjekSewaPerawatanJasaPertanian.Views.User_View;
+using ProjekSewaPerawatanJasaPertanian.Views;
+
 
 namespace ProjekSewaPerawatanJasaPertanian
 {
@@ -79,6 +81,20 @@ namespace ProjekSewaPerawatanJasaPertanian
             {
                 MessageBox.Show($"Gagal Login: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        private void linkLogin_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            RegisterView register = new RegisterView();
+            register.Show();
+            this.Hide();
+        }
+
+        private void btnKeRegister_Click(object sender, EventArgs e)
+        {
+            RegisterView register = new RegisterView();
+            register.Show();
+            this.Hide();
         }
     }
 }
